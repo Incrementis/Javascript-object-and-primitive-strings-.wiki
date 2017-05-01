@@ -5,7 +5,7 @@ Javascript has five [**types**](https://www.w3schools.com/js/js_datatypes.asp) o
 Even though the _**typeof**_ operator reports type _**object**_ for the type _**null**_, it is defined by [ECMA standards](http://www.ecma-international.org/ecma-262/5.1/#sec-8.2) as an own type.
 
 Javascript allows to create a _**string**_ object which can be concatenated with other _**string**_ values.
-Extracting a specific chracter from the object is also possible.
+Extracting a specific character from the object is also possible.
 
 One important thing to note is that an _**object**_ is never equal to another _**object**_ even though they have the same value.
 It is only equal to itself.
