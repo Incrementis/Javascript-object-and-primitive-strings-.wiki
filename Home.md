@@ -7,7 +7,7 @@ Even though the _**typeof**_ operator reports type _**object**_ for the type _**
 Javascript allows to create a _**string**_ object which can be concatenated with other _**string**_ values.
 Extracting a specific character from the object is also possible.
 
-One important thing to note is that an _**object**_ is never equal to another _**object**_ even though they have the same value.
+One important thing to note is that a _**string object**_ is never equal to another _**string object**_ even though they have the same value.
 It is only equal to itself.
 
 A primitive _**string**_ has similar _**object**_ features like calling methods or extracting properties. 
