@@ -16,7 +16,7 @@ It is possible to assigne properties to objects but not to primitives and so
 it seems that the only advantage of objects over primitives is to assign properties.
 
 ## Content 
-The user interaction part after setting some input values should looks like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part after setting some input values should look like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No Image found!](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/blob/master/wiki_images/Figure1.jpg)
 
