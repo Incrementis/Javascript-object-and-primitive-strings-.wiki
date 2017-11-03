@@ -1,5 +1,9 @@
 # Welcome to the Javascript-object-and-primitive-strings- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Javascript has five [**types**](https://www.w3schools.com/js/js_datatypes.asp) of primitive values and these are  _**boolean**_, _**number**_, _**string**_, _**null**_ and _**undefined**_. Beside those five there is also the type called _**object**_.
 
 Even though the _**typeof**_ operator reports type _**object**_ for the type _**null**_, it is defined by [ECMA standards](http://www.ecma-international.org/ecma-262/5.1/#sec-8.2) as an own type.
