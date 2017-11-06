@@ -16,7 +16,7 @@ It is only equal to itself.
 
 A primitive _**string**_ has similar _**object**_ features like calling methods or extracting properties. 
 
-It is possible to assigne properties to objects but not to primitives and so
+It is possible to assign properties to objects but not to primitives and so
 it seems that the only advantage of objects over primitives is to assign properties.
 
 ## Content 
