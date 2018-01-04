@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-truthiness-undefined-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-comparison-equal-operators-)
 ***
 
 Javascript has five [**types**](https://www.w3schools.com/js/js_datatypes.asp) of primitive values and these are  _**boolean**_, _**number**_, _**string**_, _**null**_ and _**undefined**_. Beside those five there is also the type called _**object**_.
